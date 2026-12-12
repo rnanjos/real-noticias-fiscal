@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:30:09.727563-03:00",
+  "generatedAt": "2026-12-12T04:29:26.815917-03:00",
   "windowHours": 24,
   "sources": [
     {
@@ -27,7 +27,7 @@
       "name": "Rota da Jurisprudência",
       "ok": true,
       "found": 34,
-      "accepted": 12,
+      "accepted": 1,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
       "ok": false,
       "found": 0,
       "accepted": 0,
-      "error": "HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x77ed6828bf20>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7d9f276c7110>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=25)'))"
     },
     {
       "name": "Portal da Reforma Tributária",
@@ -52,5 +52,5 @@
       "error": ""
     }
   ],
-  "totalItems": 12
+  "totalItems": 1
 }
