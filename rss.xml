@@ -5,21 +5,53 @@
 <link>https://rnanjos.github.io/real-noticias-fiscal/rss.xml</link>
 <description>Notícias fiscais e tributárias consolidadas das últimas 24 horas.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sun, 13 Dec 2026 05:52:21 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 05:29:53 +0000</lastBuildDate>
 <item>
-<title>Demétrio Magalhães será o novo vice-presidente de finanças e estratégia da Compass</title>
-<link>https://www.reformatributaria.com/como-anda-o-mercado/demetrio-magalhaes-vice-presidente-financas-estrategia-compass</link>
-<description>Demétrio Magalhães, CEO da Edge, assume em janeiro a nova vice-presidência de finanças e estratégia da Compass, do grupo Cosan.</description>
-<pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
-<guid isPermaLink="false">397823813878a7540291f9c5b17bc147ffe302a7164ef68095fc58c30b095256</guid>
+<title>Governo federal precisa revisar 218 mil contratos por causa da reforma tributária</title>
+<link>https://www.reformatributaria.com/governo/governo-revisar-218-mil-contratos-reforma-tributaria</link>
+<description>Governo federal terá de revisar 218 mil contratos por causa da reforma tributária. Acórdão do TCU indica onde o preço cai e onde sobe.</description>
+<pubDate>Sun, 13 Dec 2026 18:41:27 +0000</pubDate>
+<guid isPermaLink="false">6f9f61ecf5a9c918146141d5bb1c4d6560b92e576258d09600cbf8ecea1e2e09</guid>
 <category>Portal da Reforma Tributária</category>
 </item>
 <item>
-<title>A base que a reforma esqueceu</title>
-<link>https://www.reformatributaria.com/a-base-que-a-reforma-esqueceu-economia-subterranea-iva</link>
-<description>Marcos Cintra argumenta que o IVA não alcança a economia subterrânea e defende tributar os pagamentos para ampliar a base e reduzir a alíquota.</description>
-<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
-<guid isPermaLink="false">ad623740738d4b3db47f79319f0f16f5c21273daf45aaa511a82f9b7f03e337e</guid>
+<title>Congresso promulga PEC 26, que mantém o IPI até a cobrança do Imposto Seletivo</title>
+<link>https://www.reformatributaria.com/pec-26-promulgada-ipi-imposto-seletivo</link>
+<description>Emenda 143, da PEC 26, mantém o IPI até o Imposto Seletivo, corta 20% dos benefícios tributários no gatilho da dívida e prevê Cide para big techs.</description>
+<pubDate>Sun, 13 Dec 2026 18:38:55 +0000</pubDate>
+<guid isPermaLink="false">0a8f3adbf96feeb68521157ecdc03747ecfc4ea35cd3327cd9e8958ce8197580</guid>
+<category>Portal da Reforma Tributária</category>
+</item>
+<item>
+<title>Receita Federal libera novas APIs para apuração de CBS</title>
+<link>https://www.reformatributaria.com/tecnologia/receita-federal-apis-apuracao-cbs</link>
+<description>Receita Federal libera APIs da apuração assistida da CBS para consultar débitos, créditos e pagamentos e emitir DARF como contribuinte ou adquirente.</description>
+<pubDate>Sun, 13 Dec 2026 18:27:16 +0000</pubDate>
+<guid isPermaLink="false">14c536c3bd2836754dbe356ef901e92225c3883c6b58a1763d6eaf26af25ac0e</guid>
+<category>Portal da Reforma Tributária</category>
+</item>
+<item>
+<title>Ricardo Alegransi é o novo sócio da área tributária do Serur</title>
+<link>https://www.reformatributaria.com/como-anda-o-mercado/ricardo-alegransi-socio-tributario-serur</link>
+<description>Ricardo Alegransi, que passou por Grupo Boticário, Bichara e Mazzucco &amp; Mello, é o novo sócio da área tributária do Serur.</description>
+<pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+<guid isPermaLink="false">d9d02f453a387f81291c8774366b44383ec99b740ea04a45d1c4cd1490b25716</guid>
+<category>Portal da Reforma Tributária</category>
+</item>
+<item>
+<title>Consumo rende 28,9% dos impostos nos países da OCDE</title>
+<link>https://www.reformatributaria.com/internacional/ocde-impostos-consumo-arrecadacao-2026</link>
+<description>Impostos sobre consumo somaram 28,9% da arrecadação da OCDE em 2024, diz relatório. O IVA rendeu 6,8% do PIB. Veja os infográficos.</description>
+<pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="false">63034265fda3e272b6e7de5d359ead6f65a191a99fe5d605c247f44603609359</guid>
+<category>Portal da Reforma Tributária</category>
+</item>
+<item>
+<title>Monitor de Notas Técnicas do Portal tem 7 dias grátis para fechar 2026 com os DFe em dia</title>
+<link>https://www.reformatributaria.com/institucional-portal-reforma-tributaria/monitor-de-notas-tecnicas-do-portal-tem-7-dias-gratis-para-fechar-2026-com-os-dfe-em-dia</link>
+<description>Curadoria resume as notas técnicas da Receita Federal, do Encat e do Comitê Gestor do IBS sobre documentos fiscais eletrônicos, com IA para tirar dúvidas.</description>
+<pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
+<guid isPermaLink="false">5026a791cbe6e0dba51fdddd4b7d5309db81516f4e1d3d084fa8e8aaafe0d28d</guid>
 <category>Portal da Reforma Tributária</category>
 </item>
 </channel>
