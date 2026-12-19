@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T16:34:49.975454-03:00",
+  "generatedAt": "2026-12-19T16:01:17.026881-03:00",
   "windowHours": 24,
   "sources": [
     {
       "name": "Receita Federal",
-      "ok": true,
-      "found": 15,
-      "accepted": 3,
-      "error": ""
+      "ok": false,
+      "found": 0,
+      "accepted": 0,
+      "error": "HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /receitafederal/pt-br/assuntos/noticias/ultimas-noticias/RSS (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "name": "Portal Contábeis",
@@ -27,7 +27,7 @@
       "name": "Rota da Jurisprudência",
       "ok": true,
       "found": 34,
-      "accepted": 2,
+      "accepted": 3,
       "error": ""
     },
     {
@@ -42,15 +42,15 @@
       "ok": false,
       "found": 0,
       "accepted": 0,
-      "error": "HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f7873117020>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f3f04d30170>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=25)'))"
     },
     {
       "name": "Portal da Reforma Tributária",
       "ok": true,
       "found": 30,
-      "accepted": 17,
+      "accepted": 5,
       "error": ""
     }
   ],
-  "totalItems": 22
+  "totalItems": 8
 }
