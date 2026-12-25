@@ -5,149 +5,21 @@
 <link>https://rnanjos.github.io/real-noticias-fiscal/rss.xml</link>
 <description>Notícias fiscais e tributárias consolidadas das últimas 24 horas.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 24 Dec 2026 20:30:03 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 20:27:18 +0000</lastBuildDate>
+<item>
+<title>Feche 2026 antes de abrir 2027</title>
+<link>https://www.reformatributaria.com/opiniao/balanco-da-carreira-metas-2027</link>
+<description>Nicholas Meira propõe fazer o balanço da carreira em 2026, com ativo, passivo e patrimônio, antes de definir as metas de 2027.</description>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+<guid isPermaLink="false">8171c4076f334ffe956d358ef4ef16a02294cb61a0a93ce7b2588acadf91f06d</guid>
+<category>Portal da Reforma Tributária</category>
+</item>
 <item>
 <title>Rio de Janeiro inclui IBS e CBS na base de cálculo do ISS a partir de 2027</title>
 <link>https://www.reformatributaria.com/iva/rio-de-janeiro-ibs-cbs-base-calculo-iss</link>
 <description>Resolução do Rio de Janeiro inclui IBS e CBS na base de cálculo do ISS a partir de 2027. Simples Nacional fica de fora. Leia a íntegra.</description>
 <pubDate>Thu, 24 Dec 2026 20:30:50 +0000</pubDate>
 <guid isPermaLink="false">c8bc58486df5594cb287b6f19b2b4cd70fee02b3d2b74422c37d6f03b7e748ee</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>Tabela do redutor de compras governamentais reduz CBS para 6,27% em 2027</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/tabela-redutor-compras-governamentais-cbs-2027</link>
-<description>Tabela do redutor de compras governamentais traz 39,7% para 2027 e reduz a CBS de 10,4% para 6,27% nas vendas ao governo. Veja quem fica de fora.</description>
-<pubDate>Thu, 24 Dec 2026 19:10:56 +0000</pubDate>
-<guid isPermaLink="false">93017423bd759279d39799f435353f37060cfe91d3d8506c454b8557ceb21621</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>Tabela oficial confirma CBS de 10,4% na nota fiscal em 2027</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/tabela-aliquota-cbs-2027-nota-fiscal</link>
-<description>Nova versão da tabela de alíquotas da CBS traz 10,4% para 2027. Entenda a conta, as exceções e quando usar o percentual na nota fiscal.</description>
-<pubDate>Thu, 24 Dec 2026 19:10:53 +0000</pubDate>
-<guid isPermaLink="false">46dbc86b2c61d2e475f2a6e5715639f7988b223008b837c513589b6e62ec5ce9</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>NFe e NFCe terão campos para o preço de gôndola com IBS e CBS a partir de março</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/nfe-nfce-preco-de-gondola-ibs-cbs</link>
-<description>NFe e NFCe terão campos para o preço de gôndola com IBS, CBS e Imposto Seletivo. Testes em janeiro, produção em março e obrigação em abril de 2027.</description>
-<pubDate>Thu, 24 Dec 2026 19:10:50 +0000</pubDate>
-<guid isPermaLink="false">290a7f5dc8c6082830927ce2cfce22101bfea5523098c29496c0c3428905dc6b</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>NFe sem inscrição estadual poderá trazer ICMS em notas de importação</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/nfe-sem-inscricao-estadual-icms-importacao</link>
-<description>NFe sem inscrição estadual poderá trazer ICMS em importação e devolução. Veja o que muda na versão 1.12 da nota técnica e quem pode emitir.</description>
-<pubDate>Thu, 24 Dec 2026 19:10:48 +0000</pubDate>
-<guid isPermaLink="false">acc2b436b90fc3c36dd082972802ad53cbfdecfb9669a93c518e43d704b9b8a6</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>NFAg e NFGas: contas de água e gás terão preço final com IBS e CBS a partir de março</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/nfag-nfgas-conta-agua-gas-preco-final-ibs-cbs</link>
-<description>NFAg e NFGas terão campos para o preço final com IBS e CBS a partir de março de 2027. Veja as datas, os 3 níveis de valor e as regras das contas.</description>
-<pubDate>Thu, 24 Dec 2026 19:10:45 +0000</pubDate>
-<guid isPermaLink="false">c492134f7db76ad6044e5ef4f9040787fe96d6f7a6b9cd081428dfeafb8371cb</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>Receita abre canal para entidades e CFC enviarem dúvidas sobre regras de CBS e IBS</title>
-<link>https://www.reformatributaria.com/canal-duvidas-cbs-ibs-receita-cfc</link>
-<description>Receita abre canal para dúvidas sobre CBS e IBS. Só entidades e o CFC podem enviar. Veja o que o pedido precisa ter e como funciona.</description>
-<pubDate>Thu, 24 Dec 2026 19:04:54 +0000</pubDate>
-<guid isPermaLink="false">150882769162fe51d473e03d49b50d31b8bd889b1e53d06f5b45fcea7bbf1f48</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>NFe e NFCe poderão sair com alíquotas de IBS e CBS de 2026 ou 2027 até fevereiro</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/nfe-nfce-aliquotas-ibs-cbs-2026-2027-fevereiro</link>
-<description>NFe e NFCe aceitarão alíquotas de IBS e CBS de 2026 ou 2027 até 28.fev.2027. Veja o que muda em combustíveis, devoluções e a íntegra.</description>
-<pubDate>Thu, 24 Dec 2026 11:30:00 +0000</pubDate>
-<guid isPermaLink="false">98dcec4be396d9cc7c70686f0af48a2cec7bc2947ab389b565719376e3f19620</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>BPe: bilhete de passagem terá preço final com IBS e CBS a partir de março</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/bpe-bilhete-passagem-preco-final-ibs-cbs</link>
-<description>BPe terá campos para o preço final da passagem com IBS e CBS a partir de 1º.mar.2027. Bilhete metropolitano ganha prazo de 120 horas. Leia a íntegra.</description>
-<pubDate>Thu, 24 Dec 2026 11:25:00 +0000</pubDate>
-<guid isPermaLink="false">b719b08f4467794ccfa2ce3a79b594c7e3c826009cab399808c7188035dc3d5e</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>NF3e: conta de luz terá preço final com IBS e CBS a partir de março</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/nf3e-conta-de-luz-preco-final-ibs-cbs</link>
-<description>NF3e terá campos para o preço final da energia com IBS e CBS a partir de 1º.mar.2027. Veja o exemplo da fatura zerada e a íntegra da nota técnica.</description>
-<pubDate>Thu, 24 Dec 2026 11:20:00 +0000</pubDate>
-<guid isPermaLink="false">76fa4ab959427cd8d4cfd3cb18676c5f83866973025f5181398ee4ff9c928f39</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>Simples Nacional: regras de IBS e CBS em NFCom, CTe e BPe passam a valer em março</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/simples-nacional-ibs-cbs-nfcom-cte-bpe-marco</link>
-<description>Simples Nacional terá 7 regras de IBS e CBS em NFCom, CTe e BPe a partir de 1º.mar.2027. Veja o que informar e a íntegra das notas técnicas.</description>
-<pubDate>Thu, 24 Dec 2026 11:15:00 +0000</pubDate>
-<guid isPermaLink="false">3f901d1416e47d0652db83cc0681afb20122a0b8028de767efeb52c213e4bf9a</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>NFCom: nota de telefone e internet terá preço final com IBS e CBS a partir de março</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/nfcom-preco-final-ibs-cbs-telefone-internet</link>
-<description>NFCom terá campos para o preço final com IBS e CBS a partir de 1º.mar.2027. Veja as regras do cashback do pré-pago e a íntegra da nota técnica.</description>
-<pubDate>Thu, 24 Dec 2026 11:10:00 +0000</pubDate>
-<guid isPermaLink="false">242748ac0d54a050e2bfb36ffcca086bbe34e0273a8a4c82761e91dd6e19eb41</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>Tabela cClassTrib ganha 9 códigos de IBS e CBS e entra em uso até 4 de janeiro</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/tabela-cclasstrib-ibs-cbs-9-codigos</link>
-<description>Tabela cClassTrib de IBS e CBS passa a 182 códigos. Veja o que é, os 9 novos, o que muda na nota fiscal e a íntegra. Prazo é 4.jan.2027.</description>
-<pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
-<guid isPermaLink="false">4c77576de3a7597db4018b12e7995e3cf97ba6d007b898051727f1632b9d2074</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>CTe terá campos para mostrar o preço final do frete com IBS e CBS a partir de março</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/cte-preco-final-frete-ibs-cbs</link>
-<description>CTe terá campos com o preço final do frete, já com IBS e CBS. Veja datas, regras para Simples e MEI, rejeições e a íntegra da nota técnica.</description>
-<pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
-<guid isPermaLink="false">fcb75ddae935cde1976a5d45fd6e1a37e2d9e8344c3e07d2773ddb3dc96b77f0</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>Empresas devem seguir cronograma de documentos fiscais mesmo sem cobrança da CBS, dizem Receita/Comitê Gestor</title>
-<link>https://www.reformatributaria.com/documentos-fiscais/cronograma-documentos-fiscais-cbs-ibs-2027</link>
-<description>Receita e Comitê Gestor mantêm o cronograma de documentos fiscais com CBS e IBS, mesmo sem cobrança até 28 de fevereiro. Veja as datas.</description>
-<pubDate>Wed, 23 Dec 2026 22:22:43 +0000</pubDate>
-<guid isPermaLink="false">fdeb9d65ce3eef2c4fc82211f1fc545d6bf6aa62fb0970325b6abdfe7282e96a</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>CNPJ técnico: Receita recomenda que autônomos se regularizem até 28 de fevereiro para evitar penalidades</title>
-<link>https://www.reformatributaria.com/iva/cnpj-tecnico-autonomos-prazo-28-fevereiro-2027</link>
-<description>CNPJ técnico: Receita orienta autônomos a fazer o cadastro até 28 de fevereiro de 2027. Veja quem precisa e como se inscrever.</description>
-<pubDate>Wed, 23 Dec 2026 22:22:37 +0000</pubDate>
-<guid isPermaLink="false">6830283532b572126454fb89bef0dacfd60d97f14810d2d33192803579ff20e9</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>Ambiente de testes da CBS será reaberto para empresas e contadores em 4 de janeiro de 2027</title>
-<link>https://www.reformatributaria.com/tecnologia/ambiente-de-testes-cbs-beta-reabre-4-janeiro-2027</link>
-<description>Ambiente de testes da CBS, o Beta reabre em 4 de janeiro e fecha em meados de fevereiro. Veja o que empresas e contadores podem simular.</description>
-<pubDate>Wed, 23 Dec 2026 22:22:32 +0000</pubDate>
-<guid isPermaLink="false">9173524b9cf7a83778c18064e540c26ed6cde0f7aae0a6e2a55b623b010bf5ee</guid>
-<category>Portal da Reforma Tributária</category>
-</item>
-<item>
-<title>Leia perguntas e respostas da Receita e do Comitê Gestor sobre o adiamento da reforma tributária do consumo</title>
-<link>https://www.reformatributaria.com/iva/perguntas-e-respostas-adiamento-reforma-tributaria-receita</link>
-<description>Leia as respostas da Receita Federal e do Comitê Gestor do IBS sobre o adiamento da reforma tributária para 1º de março de 2027.</description>
-<pubDate>Wed, 23 Dec 2026 22:22:26 +0000</pubDate>
-<guid isPermaLink="false">ef2f8e5bb1e5df02b80813ea1771953057974230ac1d45cfbd4cd1d13de65f7f</guid>
 <category>Portal da Reforma Tributária</category>
 </item>
 </channel>
