@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:27:18.598276-03:00",
+  "generatedAt": "2026-12-26T16:19:03.482848-03:00",
   "windowHours": 24,
   "sources": [
     {
@@ -42,15 +42,15 @@
       "ok": false,
       "found": 0,
       "accepted": 0,
-      "error": "HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f67e26faae0>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7f7da3072a20>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=25)'))"
     },
     {
       "name": "Portal da Reforma Tributária",
       "ok": true,
       "found": 30,
-      "accepted": 2,
+      "accepted": 1,
       "error": ""
     }
   ],
-  "totalItems": 2
+  "totalItems": 1
 }
